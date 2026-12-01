@@ -1,5 +1,5 @@
 <?php
-    echo "<link rel='stylesheet' type='text/css' href='pesquisarphp.css'/>";
+    echo "<link rel='stylesheet' type='text/css' href='pesquisar.css'/>";
     include 'conexao.php';
     $nome=$_POST['txtnome'];
     $pesq=$cmd->query("select * from tbteste where nome_t like '$nome%'");

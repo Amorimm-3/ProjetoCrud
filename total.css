@@ -1,0 +1,27 @@
+*{
+    background-color: rgb(16, 88, 138);
+}
+
+h1{
+    text-align: center;
+    justify-content: center;
+    background-color: rgb(16, 88, 138);
+}
+td{
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #060606;
+    border-top: 1px solid #060606;
+    background-color: rgb(124, 188, 193);
+}
+
+th{
+    background-color: #868585;
+    font-weight: bold;
+}
+
+form{
+    text-align: center;
+    justify-content: center;
+
+}

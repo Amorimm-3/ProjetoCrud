@@ -1,9 +1,15 @@
+*{
+    text-align: center;
+    justify-content: center;
+    background-color: black;
+}
 
 table{
     font-size: 15px;
     margin-top:40px;
     width: 50%;
     background-color: rgb(62, 115, 171);
+    justify-content: center;
 }
 h1{
     text-align: center;
@@ -12,7 +18,7 @@ h1{
 }
 td{
     padding: 12px 15px;
-    text-align: left;
+    text-align: center;
     border-bottom: 1px solid #060606;
     border-top: 1px solid #060606;
     background-color: rgb(124, 188, 193);
